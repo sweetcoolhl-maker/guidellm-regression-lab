@@ -1,6 +1,6 @@
 # 14 个请求为什么出现 15 条记录
 
-[测试入口](../README.md) · [结果表](../evidence/replay.csv)
+[调度器修复 #1727](https://github.com/vllm-project/guidellm/pull/1727) · [测试入口](../README.md) · [结果表](../evidence/replay.csv)
 
 ## 从一次滚动升级说起
 

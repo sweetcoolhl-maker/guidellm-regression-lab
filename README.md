@@ -2,7 +2,7 @@
 
 **How can 14 requests produce 15 rows?** In one conversation, a failed branch can cause a running sibling to be reported as cancelled. The sibling can then finish successfully. Both rows have the same GuideLLM request ID.
 
-[中文复盘](docs/accounting.zh-CN.md) · [Public tests](tests/test_accounting.py) · [Replay counts](evidence/replay.csv) · [Scheduler issue #1725](https://github.com/vllm-project/guidellm/issues/1725) · [Streaming issue #1724](https://github.com/vllm-project/guidellm/issues/1724)
+[Scheduler PR #1727](https://github.com/vllm-project/guidellm/pull/1727) · [中文复盘](docs/accounting.zh-CN.md) · [Public tests](tests/test_accounting.py) · [Replay counts](evidence/replay.csv) · [Scheduler issue #1725](https://github.com/vllm-project/guidellm/issues/1725) · [Streaming issue #1724](https://github.com/vllm-project/guidellm/issues/1724)
 
 ## Reproduce without a model
 
@@ -21,7 +21,7 @@ check_accounting() {
 }
 check_accounting 0 0
 git fetch https://github.com/sweetcoolhl-maker/guidellm.git fix/branch-terminal-accounting
-git checkout --detach FETCH_HEAD
+git checkout --detach 39ca06106abcbe5bb90912e89f0c179294c99d93
 check_accounting 1 0
 ```
 
