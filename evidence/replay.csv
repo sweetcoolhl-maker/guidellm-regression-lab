@@ -1,0 +1,7 @@
+variant,scenario,sent,rows,duplicate_request_ids,successful,errored,incomplete,reported_output_tokens
+base,ordinary error,14,15,1,13,1,1,3329
+scheduler,ordinary error,14,14,0,13,1,0,3329
+1726,single abort,14,15,1,13,1,1,3331
+1726+scheduler,single abort,14,14,0,13,1,0,3331
+1726+scheduler,double abort,14,14,0,12,2,0,3078
+1726+scheduler,normal,18,18,0,18,0,0,4608
